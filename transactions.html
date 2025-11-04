@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Transaction History - Smart Budget</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <div class="sidebar">
+      <h2>Smart Budget</h2>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="set-budget.html">Set Budget</a>
+      <a href="add-transaction.html">Add Transaction</a>
+      <a href="transactions.html" class="active">Transaction History</a>
+      <a href="statement.html">Monthly Mini-Statement</a>
+      <button class="logout-button" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="content">
+      <h2>Transaction History</h2>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Amount</th>
+            <th>Description</th>
+            <th>Date</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="transactionTableBody">
+
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

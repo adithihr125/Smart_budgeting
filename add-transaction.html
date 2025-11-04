@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add Transaction - Smart Budget</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <div class="sidebar">
+      <h2>Smart Budget</h2>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="set-budget.html">Set Budget</a>
+      <a href="add-transaction.html" class="active">Add Transaction</a>
+      <a href="transactions.html">Transaction History</a>
+      <a href="statement.html">Monthly Mini-Statement</a>
+      <button class="logout-button" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="content">
+      <h2>Add a New Transaction</h2>
+      <form id="transaction-form">
+        <label for="txn-category">Category:</label>
+        <select id="txn-category" required></select>
+
+        <label for="txn-amount">Amount:</label>
+        <input type="number" id="txn-amount" required />
+
+        <label for="txn-description">Description:</label>
+        <input type="text" id="txn-description" placeholder="e.g. Grocery shopping, cab fare" />
+
+        <label for="txn-date">Date:</label>
+        <input type="date" id="txn-date" required />
+
+        <button type="submit">Add Transaction</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

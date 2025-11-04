@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini Statement - Smart Budget</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="dashboard">
+    <div class="sidebar">
+      <h2>Smart Budget</h2>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="set-budget.html">Set Budget</a>
+      <a href="add-transaction.html">Add Transaction</a>
+      <a href="transactions.html">Transaction History</a>
+      <a href="statement.html" class="active">Monthly Mini-Statement</a>
+      <button class="logout-button" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="content">
+      <h2>Monthly Summary</h2>
+
+      <div class="card">
+        <p><strong>Total Income:</strong> <span id="totalIncome">0</span></p>
+        <p><strong>Total Spent:</strong> <span id="totalSpent">0</span></p>
+        <p><strong>Remaining Budget:</strong> <span id="remainingBudget">0</span></p>
+      </div>
+
+      <h3>Weekly Expense Chart</h3>
+      <canvas id="categoryChart" width="400" height="200"></canvas>
+
+      <h3>Category-wise Breakdown (Monthly)</h3>
+      <ul id="categoryList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

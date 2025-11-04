@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Set Budget - Smart Budget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <div class="sidebar">
+      <h2>Smart Budget</h2>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="set-budget.html" class="active">Set Budget</a>
+      <a href="add-transaction.html">Add Transaction</a>
+      <a href="transactions.html">Transaction History</a>
+      <a href="statement.html">Monthly Mini-Statement</a>
+      <button class="logout-button" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="content">
+      <h2>Set Budget</h2>
+
+      <form id="main-budget-form">
+        <label for="totalBudget">Total Budget for the Month:</label>
+        <input type="number" id="totalBudget" placeholder="Enter Total Budget for the Month" required>
+        <label for="income">Monthly Income:</label>
+        <input type="number" id="income" placeholder="Enter Monthly Income" required>
+        <button type="submit">Save Budget</button>
+      </form>
+
+      <form id="category-form">
+        <label for="category">Category Name:</label>
+        <input type="text" id="category" placeholder="Category Name" required>
+        <label for="categoryBudget">Amount for Category:</label>
+        <input type="number" id="categoryBudget" placeholder="Amount for Category" required>
+        <button type="submit">Add/Update Category</button>
+      </form>
+
+      <div class="card">
+        <h3>Category List</h3>
+        <ul id="category-list"></ul>
+      </div>
+
+      <div class="card" style="margin-top: 10px;">
+        <h3>Miscellaneous Budget (Unassigned)</h3>
+        <p id="miscInfo">₹0</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

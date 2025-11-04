@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - Smart Budget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <div class="sidebar">
+      <h2>Smart Budget</h2>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="set-budget.html">Set Budget</a>
+      <a href="add-transaction.html">Add Transaction</a>
+      <a href="transactions.html">Transaction History</a>
+      <a href="statement.html">Monthly Mini-Statement</a>
+      <button class="logout-button" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="content">
+      <h2>Dashboard Overview</h2>
+
+      <div id="dashboard-message" class="warning-message" style="display: none;">
+        ⚠️ You have exceeded your overall budget. Please adjust your spending.
+      </div>
+
+      <div class="dashboard-cards">
+        <div class="card" id="cardSpent">
+          <h3>Total Spent</h3>
+          <p class="amount" id="spent">₹0</p>
+        </div>
+
+        <div class="card" id="cardLeft">
+          <h3>Amount Left</h3>
+          <p class="amount" id="left">₹0</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
